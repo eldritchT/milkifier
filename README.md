@@ -3,6 +3,14 @@ A simple image editing tool for stylizing your images with effects and colors in
 
 ![screenshot](img/screenshot0.png)
 
+## Notice
+This repo only exists for reference and is not maintained or supported. I decided to fully abandon this project in favor of something new and less spaghetti-shaped (hopefully).
+
+### Alternatives
+Something you can actually use instead of this.
+- [Milk Filter Online](https://figurophobia.github.io/Milk-Filter-Online)
+- [MilkUP](https://saezv1l.itch.io/milkify)
+
 ## Features & todos
 - [x] Adjusting contrast
 - [x] Adjusting brightness
